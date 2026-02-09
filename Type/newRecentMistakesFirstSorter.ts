@@ -14,4 +14,13 @@ export const newRecentMistakesFirstSorter: CardOrganizer = {
         return [...mistakes, ...corrects];
     }
 };
+const testCards: Card[] = [
+    { answeredCorrectly: true },
+    { answeredCorrectly: false },
+    { answeredCorrectly: true },
+    { answeredCorrectly: false },
+];
+
+console.log("Result After Order:", newRecentMistakesFirstSorter.organize(testCards));
+
 
